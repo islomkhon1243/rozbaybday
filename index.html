@@ -56,9 +56,13 @@
   <main>
     <section class="cover" id="cover" aria-labelledby="title">
       <picture class="cover-image"><img src="assets/cover.webp" alt="" fetchpriority="high"></picture>
+      <div class="cover-motion" id="cover-motion" aria-hidden="true">
+        <video id="cover-video" src="assets/cover-motion.mp4" muted loop playsinline preload="none" disablepictureinpicture></video>
+      </div>
       <div class="cover-shade"></div>
       <canvas id="embers" class="embers" aria-hidden="true"></canvas>
       <div class="cover-frame" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <button class="cover-video-toggle" id="cover-video-toggle" type="button">Включить видео</button>
       <div class="container cover-inner">
         <p class="eyebrow cover-tag"><span></span>Подарочное издание <b> / </b> <a href="#december"><time datetime="2026-12-12">12.12.2026</time></a></p>
         <h1 id="title" tabindex="-1">РОЗБАЙ<span>ГЛАВА 25<span class="title-period">.</span></span></h1>
@@ -227,7 +231,7 @@
       <p class="eyebrow section-tag"><span></span> 04 / Бонус</p>
       <div class="section-head">
         <h2 id="bonus-title">После титров</h2>
-        <p>Две истории о Розике. Открой любую и реши, что он ответит.</p>
+        <p>Пять историй о Розике. Открой любую и реши, что он ответит.</p>
       </div>
       <div class="route-grid">
         <button class="route-card route-mika" type="button" data-route="mika">
@@ -247,6 +251,36 @@
           <span class="route-copy">
             <span class="route-name">Рэй</span>
             <strong>Дуэль под полумесяцем</strong>
+            <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
+          </span>
+        </button>
+        <button class="route-card route-hutao route-extra" type="button" data-route="hutao">
+          <span class="route-art" aria-hidden="true">
+            <img src="assets/hutao.webp" alt="Розбай и Ху Тао с фонарём на крыше в Ли Юэ" loading="lazy" width="864" height="1152">
+          </span>
+          <span class="route-copy">
+            <span class="route-name">Ху Тао</span>
+            <strong>Фонарь без адреса</strong>
+            <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
+          </span>
+        </button>
+        <button class="route-card route-furina route-extra" type="button" data-route="furina">
+          <span class="route-art" aria-hidden="true">
+            <img src="assets/furina.webp" alt="Розбай и Фурина со сценарием на сцене оперы" loading="lazy" width="864" height="1152">
+          </span>
+          <span class="route-copy">
+            <span class="route-name">Фурина</span>
+            <strong>Премьера для одного</strong>
+            <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
+          </span>
+        </button>
+        <button class="route-card route-anastasia route-extra" type="button" data-route="anastasia">
+          <span class="route-art" aria-hidden="true">
+            <img src="assets/anastasia.webp" alt="Розбай и Анастасия с рукописью у окна ледяного дворца" loading="lazy" width="864" height="1152">
+          </span>
+          <span class="route-copy">
+            <span class="route-name">Анастасия · Царица</span>
+            <strong>Страница среди льда</strong>
             <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
           </span>
         </button>
