@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e12">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Подарочная глава манги для Розбая. Кентау, 12 декабря 2026.">
+  <title>Розбай — Глава 25</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preload" href="assets/cover.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <dialog class="birthday-gate" id="birthday-gate" aria-labelledby="birthday-title" aria-describedby="birthday-prompt">
+    <div class="birthday-stage">
+      <div class="cover-frame" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="birthday-inner">
+        <p class="eyebrow birthday-date"><span aria-hidden="true">✦</span> Кентау · 12.12.2026</p>
+        <h2 id="birthday-title">С днём рождения,<br><em>Розбай!</em></h2>
+        <div class="cake-stage" aria-hidden="true">
+          <div class="cake-orbit"></div>
+          <span class="cake-spark">✦</span><span class="cake-spark">✧</span><span class="cake-spark">✦</span>
+          <div class="cake">
+            <div class="cake-plate"></div>
+            <div class="cake-sponge"></div>
+            <div class="cake-icing"></div>
+            <div class="cake-candles">
+              <span class="number-candle"><i class="flame"></i><i class="smoke"></i>2</span>
+              <span class="number-candle"><i class="flame"></i><i class="smoke"></i>5</span>
+            </div>
+          </div>
+        </div>
+        <p id="birthday-prompt" class="birthday-prompt">Загадай желание. Дальше — твоя глава.</p>
+        <button class="button primary birthday-button" id="blow-candles" type="button" autofocus>Задуть свечи <span aria-hidden="true">✦</span></button>
+      </div>
+    </div>
+  </dialog>
+  <a class="skip" href="#cover">Перейти к истории</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#cover"><span class="mark" aria-hidden="true">✦</span><span>ROZBAY<span class="brand-separator"> / </span><span class="brand-volume">VOL. 25</span></span></a>
+      <nav aria-label="Разделы главы">
+        <a href="#cover" aria-current="location">Обложка</a>
+        <a href="#archive">Образы</a>
+        <a href="#letter">Письмо</a>
+        <a href="#song">Песня</a>
+        <a href="#bonus">Бонус <span aria-hidden="true">✦</span></a>
+      </nav>
+      <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Включить музыку"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-label">Звук выкл.</span></button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="cover" id="cover" aria-labelledby="title">
+      <picture class="cover-image"><img src="assets/cover.webp" alt="" fetchpriority="high"></picture>
+      <div class="cover-shade"></div>
+      <canvas id="embers" class="embers" aria-hidden="true"></canvas>
+      <div class="cover-frame" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="container cover-inner">
+        <p class="eyebrow cover-tag"><span></span>Подарочное издание <b> / </b> <a href="#december"><time datetime="2026-12-12">12.12.2026</time></a></p>
+        <h1 id="title" tabindex="-1">РОЗБАЙ<span>ГЛАВА 25<span class="title-period">.</span></span></h1>
+        <p class="cover-lead">Пока Кентау спит, ты пишешь свою историю.<br class="desktop-break"> Сегодня одна глава — о тебе.</p>
+        <div class="cover-actions"><a class="button primary" id="start" href="#archive">Открыть главу <span aria-hidden="true">↗</span></a><a class="quiet" href="#letter">К письму <span aria-hidden="true">↓</span></a></div>
+        <div class="cover-footer"><span>КЕНТАУ <i></i> КАЗАХСТАН</span><a href="#december">ЛИСТАЙ ДАЛЬШЕ <b aria-hidden="true">↓</b></a></div>
+      </div>
+    </section>
+
+    <section class="december" id="december" aria-labelledby="date-title">
+      <div class="container december-inner">
+        <div class="december-copy">
+          <p class="eyebrow section-tag"><span></span> День рождения Розбая</p>
+          <h2 id="date-title">Двенадцать.<br><em>Двенадцать.</em></h2>
+          <p>Двенадцатый день двенадцатого месяца. Уже звучит как название одной из твоих историй, Розбай.</p>
+        </div>
+        <div class="date-display" id="date-display">
+          <span class="date-orbit" aria-hidden="true"></span>
+          <span class="date-glint date-glint-top" aria-hidden="true">✦</span>
+          <span class="date-glint date-glint-bottom" aria-hidden="true">✧</span>
+          <button class="date-button" id="date-button" aria-label="Повернуть медальон и узнать год рождения" type="button">
+            <span class="date-tilt" aria-hidden="true">
+              <span class="date-medallion">
+                <i class="date-edge"></i><i class="date-edge"></i><i class="date-edge"></i><i class="date-edge"></i><i class="date-edge"></i>
+                <span class="date-face date-front">
+                  <span class="date-face-name">РОЗБАЙ</span>
+                  <span class="date-numbers">12<span>.</span>12</span>
+                  <span class="date-face-note">ДЕНЬ РОЖДЕНИЯ</span>
+                </span>
+                <span class="date-face date-back">
+                  <span class="date-face-name">12 ДЕКАБРЯ</span>
+                  <span class="date-numbers">2001</span>
+                  <span class="date-face-note">РОЗБАЙ</span>
+                </span>
+              </span>
+            </span>
+            <span class="date-control" id="date-control"><span aria-hidden="true">↻</span> Повернуть медальон</span>
+          </button>
+          <p id="date-status" class="sr-only" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="archive container" id="archive" aria-labelledby="archive-title">
+      <p class="eyebrow section-tag"><span></span> 01 / Образы</p>
+      <div class="section-head"><h2 id="archive-title">Три стороны<br><em>одного героя.</em></h2><p>У каждой — свой кадр. Открой любой, чтобы прочитать сцену.</p></div>
+      <div class="cards">
+        <button class="card" type="button" data-scene="0">
+          <img src="assets/night.webp" alt="" loading="lazy" width="800" height="1200">
+          <span class="card-info"><span class="card-number">КАДР 01</span><strong>Ночная смена</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="card" type="button" data-scene="1">
+          <img src="assets/author.webp" alt="" loading="lazy" width="500" height="1024">
+          <span class="card-info"><span class="card-number">КАДР 02</span><strong>Рукопись</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="card" type="button" data-scene="2">
+          <img src="assets/friend.webp" alt="" loading="lazy" width="500" height="1024">
+          <span class="card-info"><span class="card-number">КАДР 03</span><strong>Свой человек</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="manuscript" aria-labelledby="manuscript-title">
+      <div class="container manuscript-inner">
+        <div class="page-count" aria-hidden="true">150<span>.</span></div>
+        <div><p class="eyebrow section-tag"><span></span> Из рукописи</p><h2 id="manuscript-title">150 страниц.<br>И это только начало.</h2><p>Ты написал их, пока служил в армии. Я до сих пор думаю о том, сколько любви к своей истории нужно, чтобы написать столько в таких условиях. Надеюсь, однажды я увижу, как твой мир оживает на страницах манги.</p></div>
+      </div>
+    </section>
+
+    <section class="letter-section container" id="letter" aria-labelledby="letter-title">
+      <p class="eyebrow section-tag"><span></span> 02 / Письмо</p>
+      <div class="letter-layout">
+        <figure class="photograph"><img src="assets/rozbay.webp" alt="Розбай за столом на фоне настенной иллюстрации" loading="lazy" width="560" height="640"><figcaption>Розбай · 12.12.2001</figcaption></figure>
+        <div class="letter">
+          <h2 id="letter-title">Розбай, с днём<br>рождения!</h2>
+          <p>Мы поближе познакомились в сентябре. Вроде всего несколько месяцев прошло, а у меня уже ощущение, что знаю тебя гораздо дольше. Ты за это время успел стать одним из самых близких моих друзей.</p>
+          <p>Я очень ценю в тебе то, что даже после ночной смены за компьютером ты находишь силы выслушать и поддержать. С тобой можно по-честному поговорить о том, что волнует, и через минуту уже смеяться над какой-нибудь ерундой. Мне этого очень не хватало.</p>
+          <p>Хочу, чтобы в твоих 25 было время на свои истории, на сон после смены и на людей, с которыми тебе самому будет так же тепло. И если когда-нибудь захочется показать кому-то то, что ты пишешь, я буду рад прочитать. Даже черновик.</p>
+          <p class="signature">Обнимаю, Сайхон <span aria-hidden="true">✦</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="song container" id="song" aria-labelledby="song-title">
+      <p class="eyebrow section-tag"><span></span> 03 / Опенинг</p>
+      <div class="song-layout">
+        <div class="song-info">
+          <h2 id="song-title">Розбай,<br><em>это твоя<br>глава!</em></h2>
+          <div class="song-controls">
+            <button class="song-play" id="song-play" type="button" aria-label="Воспроизвести песню">▶</button>
+            <div class="song-seek">
+              <input id="song-position" type="range" min="0" max="1" value="0" step=".1" aria-label="Позиция в песне" disabled>
+              <div class="song-clock"><span id="song-current">0:00</span><span id="song-length">0:00</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="lyrics-panel">
+          <h3>Текст песни</h3>
+          <div class="lyrics-scroll" id="lyrics" tabindex="0" aria-label="Текст песни">
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="7.76" data-end="10.61">Кентау ещё спит.</button>
+              <button type="button" class="lyric-line" data-start="10.61" data-end="12.30">Переверни страницу.</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="23.60" data-end="26.10">Синий свет на стене, тишина.</button>
+              <button type="button" class="lyric-line" data-start="26.10" data-end="29.00">В гарнитуре опять чей-то голос.</button>
+              <button type="button" class="lyric-line" data-start="29.00" data-end="31.91">Ты спокойно ответишь в ночи,</button>
+              <button type="button" class="lyric-line" data-start="31.91" data-end="34.75">Даже если давно тяжело самому.</button>
+              <button type="button" class="lyric-line" data-start="34.75" data-end="37.66">А когда на экране затихнет звонок,</button>
+              <button type="button" class="lyric-line" data-start="37.66" data-end="40.58">И над крышами небо светлеет,</button>
+              <button type="button" class="lyric-line" data-start="40.58" data-end="43.43">Ты откроешь тетрадь и допишешь строку,</button>
+              <button type="button" class="lyric-line" data-start="43.43" data-end="46.29">Что всю ночь у тебя в голове.</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="46.97" data-end="49.46">В армии, между отбоем и утром,</button>
+              <button type="button" class="lyric-line" data-start="49.46" data-end="52.17">Твой новый мир собирался по буквам.</button>
+              <button type="button" class="lyric-line" data-start="52.17" data-end="55.27">Сто пятьдесят страниц позади.</button>
+              <button type="button" class="lyric-line" data-start="55.27" data-end="58.10">А что дальше? Переверни!</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="58.37" data-end="61.13">Розбай, это твоя глава!</button>
+              <button type="button" class="lyric-line" data-start="61.13" data-end="64.01">Глава двадцать пятая — вперёд!</button>
+              <button type="button" class="lyric-line" data-start="64.01" data-end="66.90">Пусть над Кентау, в городе спящем,</button>
+              <button type="button" class="lyric-line" data-start="66.90" data-end="69.84">Солнце над крышами встанет вот-вот.</button>
+              <button type="button" class="lyric-line" data-start="69.84" data-end="72.70">Розбай, это твоя глава!</button>
+              <button type="button" class="lyric-line" data-start="72.70" data-end="75.59">Пиши, даже если дрожит рука.</button>
+              <button type="button" class="lyric-line" data-start="75.59" data-end="78.48">И если захочешь дать почитать —</button>
+              <button type="button" class="lyric-line" data-start="78.48" data-end="85.65">Я буду ждать. Я буду ждать!</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="92.66" data-end="95.54">Помнишь, как в сентябре мы разговорились?</button>
+              <button type="button" class="lyric-line" data-start="95.54" data-end="98.44">А теперь тебе первому пишу.</button>
+              <button type="button" class="lyric-line" data-start="98.44" data-end="101.32">Можно даже начать с «ты прикинь, что случилось»,</button>
+              <button type="button" class="lyric-line" data-start="101.32" data-end="104.19">И я знаю, что ты дослушаешь.</button>
+              <button type="button" class="lyric-line" data-start="104.19" data-end="107.08">За твоим «да нормально» я слышу усталость,</button>
+              <button type="button" class="lyric-line" data-start="107.08" data-end="110.02">Даже если ты снова шутишь.</button>
+              <button type="button" class="lyric-line" data-start="110.02" data-end="112.86">В день рождения можно оставить тетрадь.</button>
+              <button type="button" class="lyric-line" data-start="112.86" data-end="116.24">Твои герои до завтра потерпят.</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="117.61" data-end="120.42">Двенадцатое декабря.</button>
+              <button type="button" class="lyric-line" data-start="120.42" data-end="123.19">Весь город за окном в снегу.</button>
+              <button type="button" class="lyric-line" data-start="123.19" data-end="126.06">Загадай что-нибудь для себя.</button>
+              <button type="button" class="lyric-line" data-start="126.06" data-end="130.32">А я за тебя свечу зажгу.</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="130.74" data-end="133.49">Розбай, это твоя глава!</button>
+              <button type="button" class="lyric-line" data-start="133.49" data-end="136.37">Глава двадцать пятая — вперёд!</button>
+              <button type="button" class="lyric-line" data-start="136.37" data-end="139.26">Пусть над Кентау, в городе спящем,</button>
+              <button type="button" class="lyric-line" data-start="139.26" data-end="142.20">Солнце над крышами встанет вот-вот.</button>
+              <button type="button" class="lyric-line" data-start="142.20" data-end="145.04">Розбай, это твоя глава!</button>
+              <button type="button" class="lyric-line" data-start="145.04" data-end="147.94">Пусть в ней будет больше хороших дней.</button>
+              <button type="button" class="lyric-line" data-start="147.94" data-end="150.83">И когда ты решишь показать свой мир —</button>
+              <button type="button" class="lyric-line" data-start="150.83" data-end="159.80">Я буду первым, кто скажет: «Дай почитать!»</button>
+            </div>
+            <div class="lyric-group">
+              <button type="button" class="lyric-line" data-start="161.44" data-end="165.30">С днём рождения, Розбай.</button>
+              <button type="button" class="lyric-line" data-start="165.30" data-end="173.49">Продолжение следует.</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bonus container" id="bonus" aria-labelledby="bonus-title">
+      <p class="eyebrow section-tag"><span></span> 04 / Бонус</p>
+      <div class="section-head">
+        <h2 id="bonus-title">После титров</h2>
+        <p>Две истории о Розике. Открой любую и реши, что он ответит.</p>
+      </div>
+      <div class="route-grid">
+        <button class="route-card route-mika" type="button" data-route="mika">
+          <span class="route-art" aria-hidden="true">
+            <img src="assets/mika.webp" alt="Розик и Мика в золотом зале при свечах" loading="lazy" width="864" height="1152">
+          </span>
+          <span class="route-copy">
+            <span class="route-name">Мика</span>
+            <strong>Последний танец</strong>
+            <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
+          </span>
+        </button>
+        <button class="route-card route-rei" type="button" data-route="rei">
+          <span class="route-art" aria-hidden="true">
+            <img src="assets/rei.webp" alt="Розик и Рэй на балконе замка под полумесяцем" loading="lazy" width="864" height="1152">
+          </span>
+          <span class="route-copy">
+            <span class="route-name">Рэй</span>
+            <strong>Дуэль под полумесяцем</strong>
+            <span class="route-action">Открыть историю <span aria-hidden="true">↗</span></span>
+          </span>
+        </button>
+      </div>
+      <div class="secret-page" id="secret-page" hidden>
+        <div>
+          <p class="eyebrow section-tag"><span></span> Эпилог</p>
+          <h3>Страница 151</h3>
+        </div>
+        <button class="button outline" id="open-epilogue" type="button">Открыть страницу <span aria-hidden="true">✦</span></button>
+      </div>
+      <p id="bonus-status" class="sr-only" role="status"></p>
+    </section>
+    <section class="vault-quest container" id="vault-quest" aria-labelledby="quest-title">
+      <div class="quest-shell" id="quest-shell" data-step="catch">
+        <div class="quest-copy">
+          <p class="eyebrow section-tag"><span></span> Секретная дверь</p>
+          <h2 id="quest-title">Ключ сбежал.</h2>
+          <p id="quest-instructions" role="status">Он летит к двери. Успей поймать его!</p>
+          <form class="vault-code" id="vault-code" hidden novalidate>
+            <label for="vault-number">Код из двух цифр</label>
+            <div class="vault-code-controls">
+              <input id="vault-number" type="text" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="code-feedback">
+              <button class="button primary" type="submit">Проверить ↗</button>
+            </div>
+            <p id="code-feedback" role="status"></p>
+          </form>
+          <button class="button primary" id="reopen-vault" type="button" hidden>Войти в тайник ↗</button>
+        </div>
+        <div class="quest-stage">
+          <span class="quest-trail" aria-hidden="true"></span>
+          <button class="flying-key" id="flying-key" type="button" aria-label="Поймать летящий ключ">
+            <span class="key-token" aria-hidden="true"></span>
+          </button>
+          <button class="quest-door" id="quest-door" type="button" aria-label="Открыть дверь ключом" disabled>
+            <span class="door-leaf" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container end"><span>С днём рождения, Розбай <b aria-hidden="true">✦</b></span><a href="#cover">К обложке ↑</a></footer>
+
+  <dialog id="scene" aria-labelledby="scene-title">
+    <div class="scene-shell">
+      <button class="close" id="close-scene" type="button" aria-label="Закрыть сцену" autofocus>×</button>
+      <div class="scene-art"><img id="scene-image" alt=""></div>
+      <div class="scene-text">
+        <p class="eyebrow section-tag"><span></span><span id="scene-label"></span></p>
+        <h2 id="scene-title"></h2>
+        <div id="scene-lines" aria-live="polite"></div>
+        <div class="scene-actions"><button id="previous" class="button outline" type="button">← Назад</button><button id="next" class="button primary" type="button"></button></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="story-dialog" id="bonus-story" aria-labelledby="bonus-story-title">
+    <div class="story-shell" id="story-shell">
+      <button class="close" id="close-bonus-story" type="button" aria-label="Закрыть историю">×</button>
+      <div class="route-art" id="story-art">
+        <img id="story-image" alt="" width="864" height="1152">
+      </div>
+      <div class="story-body">
+        <p class="eyebrow section-tag"><span></span><span id="story-caption"></span></p>
+        <h2 id="bonus-story-title" tabindex="-1"></h2>
+        <div id="story-page"></div>
+        <div class="story-options" id="story-options"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="vault-page" id="vault-page" aria-labelledby="vault-page-title">
+    <img class="vault-particles" id="vault-particles" data-filename="particles.gif" alt="" aria-hidden="true" hidden>
+    <div class="vault-page-inner">
+      <button class="vault-back" id="vault-back" type="button">← К главе</button>
+      <header class="vault-welcome">
+        <div class="vault-welcome-copy">
+          <p class="eyebrow section-tag"><span></span> Доступ открыт</p>
+          <h2 id="vault-page-title" tabindex="-1">Добро пожаловать<br><em>в тайник.</em></h2>
+          <p>Сюда попадают только те, кто заслужил доступ. Розик, ты поймал ключ и угадал код. Галерея твоя.</p>
+        </div>
+        <img class="vault-emblem" src="assets/vault-emblem.png" alt="" width="640" height="640">
+      </header>
+      <section class="vault-gallery-section" aria-labelledby="vault-gallery-title">
+        <div class="vault-gallery-head">
+          <h3 id="vault-gallery-title">Шедеврогалерея</h3>
+        </div>
+        <p id="vault-gallery-status" class="vault-gallery-status" role="status"></p>
+        <div class="vault-gallery" id="vault-gallery" data-gallery-folder="assets/vault/" data-gallery-extension="jpg"></div>
+      </section>
+    </div>
+  </dialog>
+  <dialog class="vault-photo" id="vault-photo" aria-labelledby="vault-photo-title">
+    <button class="close" id="close-vault-photo" type="button" aria-label="Закрыть фото">×</button>
+    <img id="vault-photo-image" alt="">
+    <div class="vault-photo-bar">
+      <button class="button outline" id="previous-vault-photo" type="button" aria-label="Предыдущее фото">←</button>
+      <p id="vault-photo-title"></p>
+      <button class="button outline" id="next-vault-photo" type="button" aria-label="Следующее фото">→</button>
+    </div>
+  </dialog>
+
+  <!-- Чтобы поставить свой опенинг, замени файл assets/opening.mp3. -->
+  <audio id="opening" src="assets/opening.mp3" preload="auto" loop></audio>
+</body>
+</html>
